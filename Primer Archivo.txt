@@ -1,4 +1,4 @@
 Primera línea de texto
-Segunda Linea de texto. Y mas correcciones
+Segunda Linea de texto. Ya menos correcciones
 Tercera Linea de texto
 Cuarta linea de texto. 
